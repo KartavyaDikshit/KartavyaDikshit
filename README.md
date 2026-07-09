@@ -69,7 +69,7 @@ My expertise lies in building scalable AI-driven applications, real-time analyti
 ## GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=KartavyaDikshit&show_icons=true&theme=radical&hide_border=true&title_color=fff&icon_color=fff&text_color=ccc&bg_color=1e1e1e" alt="Kartavya's GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KartavyaDikshit&theme=radical" alt="Kartavya's GitHub Stats" />
   <br/>
   <br/>
   <img src="https://streak-stats.demolab.com/?user=KartavyaDikshit&theme=radical&hide_border=true&title_color=fff&text_color=ccc&bg_color=1e1e1e" alt="Kartavya's GitHub Streak" />
