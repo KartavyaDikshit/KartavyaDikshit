@@ -9,7 +9,7 @@
   <a href="https://www.linkedin.com/in/kartavya-dikshit"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/KartavyaDikshit"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://www.iaecconsultants.in/"><img src="https://img.shields.io/badge/IAEC_Consultants-4A154B?style=for-the-badge&logo=web&logoColor=white" alt="IAEC Consultants" /></a>
-  <a href="https://thebrainyinsights.com/"><img src="https://img.shields.io/badge/The_Brainy_Insights-008080?style=for-the-badge&logo=web&logoColor=white" alt="The Brainy Insights" /></a>
+  <a href="https://brainyinsights.com/"><img src="https://img.shields.io/badge/The_Brainy_Insights-008080?style=for-the-badge&logo=web&logoColor=white" alt="The Brainy Insights" /></a>
 </div>
 
 <br />
@@ -56,7 +56,7 @@ My expertise is rooted in building scalable AI-driven applications, real-time an
 ## 🌟 Featured Projects
 
 ### **Web Development & Platforms**
-* **[TheBrainyInsightsReplatform](https://github.com/KartavyaDikshit/TheBrainyInsightsReplatform)**: A complete replatforming project for [The Brainy Insights](https://thebrainyinsights.com/), architected using TypeScript for high scalability.
+* **[TheBrainyInsightsReplatform](https://github.com/KartavyaDikshit/TheBrainyInsightsReplatform)**: A complete replatforming project for [The Brainy Insights](https://brainyinsights.com/), architected using TypeScript for high scalability.
 * **[IAEC](https://github.com/KartavyaDikshit/IAEC)**: Web platform repository associated with [IAEC Consultants](https://www.iaecconsultants.in/).
 * **[Admin_Dashboard](https://github.com/KartavyaDikshit/Admin_Dashboard)**: A robust administrative dashboard interface.
 
@@ -69,7 +69,6 @@ My expertise is rooted in building scalable AI-driven applications, real-time an
 
 ### **Tools & Utilities**
 * **[DinoCLI](https://github.com/KartavyaDikshit/DinoCLI)**: A robust Python-based Command Line Interface (CLI) application.
-* **[Arbeitlos](https://github.com/KartavyaDikshit/Arbeitlos)**: Utility project and codebase.
 
 ---
 
